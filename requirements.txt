@@ -3,8 +3,8 @@
 
 # Core inference / evaluation dependencies
 openai==2.30.0
-litellm==1.77.1
-requests==2.32.5
+litellm==1.109.0.dev1
+requests==2.33.0
 transformers>=4.56.0,<5.0
 tiktoken==0.11.0
 tqdm==4.67.1
@@ -13,7 +13,7 @@ qwen-agent==0.0.26
 
 # Inference runtime
 sandbox_fusion==0.3.7
-torch==2.10.0
+torch==2.13.0
 vllm==0.19.0
 
 # Evaluation utilities
